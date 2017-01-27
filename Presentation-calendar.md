@@ -1,3 +1,5 @@
+We meet at 9am in 1011 Evans.
+
 
 Date       | Topic                      | Presenter (blogger)
 -----------|----------------------------|--------------------
